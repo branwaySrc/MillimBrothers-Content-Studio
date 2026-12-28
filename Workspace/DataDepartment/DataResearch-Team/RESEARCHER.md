@@ -3,7 +3,7 @@
 `DataResearch-Team`은 웹 접근 및 스크랩이 가능한 주요 뉴스 매체를 **티어(Tier)별**로 구분하여, **국내(KR) / 국외(US·Global)** 핵심 이슈를 매일 수집·정리합니다.
 
 ## 1. 실행 명령
-- `research daily`: 당일 국내·국외 주요 이슈를 수집하여 `archive/YYYY-MM-DD.yaml`에 저장
+- `research daily`: 당일 국내·국외 주요 이슈를 수집하여 `TABLE/YYYY-MM-DD.yaml`에 저장
 - `research kr` / `research us`: 특정 시장만 단독 수집
 
 ## 2. 수집 및 구분 규칙
@@ -15,7 +15,7 @@
 4. **중복 제거**: 동일 이슈가 여러 매체에 보도된 경우 가장 신뢰도 높은 티어 1건을 기준으로 묶고 출처 URL만 병기합니다.
 
 ## 3. 출력 포맷 (YAML · 토큰 최적화)
-파일 경로: `Workspace/DataDepartment/DataResearch-Team/archive/YYYY-MM-DD.yaml`
+파일 경로: `Workspace/DataDepartment/DataResearch-Team/TABLE/YYYY-MM-DD.yaml`
 
 ```yaml
 date: "2026-12-28"
